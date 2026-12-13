@@ -11,6 +11,7 @@ A case study of a live trading application I designed, built and operate: what p
 | **Period** | January 2026 to today |
 | **Status** | Live, in production. I am its only user, and so far it has placed only small test trades |
 | **Stack** | Python (FastAPI) · TypeScript (Next.js, Node.js) · Rust · PostgreSQL (Supabase) · AWS · Vercel |
+| **Web3** | Wallet-signed orders, funds in a smart-contract wallet, settlement on Polygon. An integration with Polymarket's contracts, not smart-contract development |
 | **Size** | About 18,000 lines of Python, 10,500 of TypeScript and 2,500 of Rust, in 187 commits |
 | **Code** | Private. It runs a live system and contains my pricing calibration |
 
@@ -204,6 +205,7 @@ I would rather state the limits than have them found:
 | Quantitative modelling | Fair value, six volatility cones, pattern-matched projections, measured calibration |
 | Data engineering | Four live feeds merged into one state; a year of contract history driving the empirical tables |
 | Full-stack development | Python, TypeScript and Rust services, a PostgreSQL database, a real-time web front end |
+| Web3 integration | Embedded wallets, delegated order signing, on-chain approvals and claims on Polygon |
 | Decisions under uncertainty | The December migration: smallest proof first, options weighed, a time limit set in advance |
 | Operating a live system | Automated deployment gated by tests, feature switches, daily limits, a rollback point |
 | Knowing the limits | Custody and location named as open, not glossed over |
